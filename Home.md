@@ -10,11 +10,23 @@ _Note:_ all of the elements in a NumPy array should be homogeneous. The mathemat
 * An array can be indexed by a tuple of nonnegative integers, by booleans, by another array, or by integers. The rank of the array is the number of dimensions._ "we can initialize NumPy arrays is from Python lists, using nested lists for two- or higher-dimensional data."_:
 `a = np.array([1, 2, 3, 4, 5, 6])` or `a = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])`
 
-_Note:_ The NumPy ndarray class is used to represent both matrices and vectors. A vector is an array with a single dimension (there’s no difference between row and column vectors), while a matrix refers to an array with two dimensions. For 3-D or higher dimensional arrays, the term tensor is also commonly used.In NumPy, dimensions are called **axes. **
+_Note:_ The NumPy ndarray class is used to represent both matrices and vectors. A vector is an array with a single dimension (there’s no difference between row and column vectors), while a matrix refers to an array with two dimensions. For 3-D or higher dimensional arrays, the term tensor is also commonly used.In NumPy, dimensions are called **axes**.
 * We can create an array filled with 0’s: `np.zeros(2)`.Or an array filled with 1’s:`np.ones(2)`
 * We can an array that contains a range of evenly spaced intervals. To do this, you will specify the first number, last number, and the step size.
  `np.arange(2, 9, 2)`
 * We can Generate an array with 5 values linearly spaced between 0 and 10 (inclusive). `np.linspace(0, 10, num=5)`
+
+* We can  sort the numbers in ascending order with:`np.sort(arr)`
+* In addition to sort, which returns a sorted copy of an array, you can use:
+1. [argsort](https://numpy.org/doc/stable/reference/generated/numpy.argsort.html#numpy.argsort), which is an indirect sort along a specified axis,
+
+2. [lexsort](https://numpy.org/doc/stable/reference/generated/numpy.lexsort.html#numpy.lexsort), which is an indirect stable sort on multiple keys,
+
+3. [searchsorted](https://numpy.org/doc/stable/reference/generated/numpy.searchsorted.html#numpy.searchsorted), which will find elements in a sorted array, and
+
+3. [partition](https://numpy.org/doc/stable/reference/generated/numpy.partition.html#numpy.partition), which is a partial sort.
+
+
 
 
 
