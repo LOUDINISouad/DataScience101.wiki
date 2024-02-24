@@ -26,6 +26,12 @@ _Note:_ The NumPy ndarray class is used to represent both matrices and vectors. 
 
 3. [partition](https://numpy.org/doc/stable/reference/generated/numpy.partition.html#numpy.partition), which is a partial sort.
 
+* We can concatenate two arrays with np.concatenate():`np.concatenate((a, b))`
+* `ndarray.ndim` will tell you the number of axes, or dimensions, of the array.
+* `ndarray.size` will tell you the total number of elements of the array. This is the product of the elements of the array’s shape.
+* `ndarray.shape` will display a tuple of integers that indicate the number of elements stored along each dimension of the array. 
+
+
 
 
 
