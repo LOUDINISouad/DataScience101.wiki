@@ -31,6 +31,8 @@ _Note:_ The NumPy ndarray class is used to represent both matrices and vectors. 
 * `ndarray.size` will tell you the total number of elements of the array. This is the product of the elements of the array’s shape.
 * `ndarray.shape` will display a tuple of integers that indicate the number of elements stored along each dimension of the array. 
 
+* Using `arr.reshape()` will give a new shape to an array without changing the data. Just remember that when you use the reshape method, the array you want to produce needs to have the same number of elements as the original array.`a = np.arange(6)` --> `b = a.reshape(3, 2)`
+
 
 
 
